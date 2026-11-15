@@ -69,7 +69,10 @@
 - 🚗 **[落地安顿与人生第一台车防坑实战手册](https://stardustdemo.gumroad.com/l/us-settling-in-and-first-car-chinese-playbook)** + **[华州驾照学习与路考准备包](https://stardustdemo.gumroad.com/l/wa-driver-license-chinese-study-roadtest-pack)**
 - 💳 **[美国零信用到高分实战指南](https://stardustdemo.gumroad.com/l/us-credit-from-zero-chinese-guide)** + **[首年报税材料整理清单](https://stardustdemo.gumroad.com/l/us-first-year-tax-prep-chinese-organizer)**
 - 🏥 **[美国看病与急诊双语沟通救急包](https://stardustdemo.gumroad.com/l/us-healthcare-doctor-visit-bilingual-kit)** + **[美国租房合同 12 大霸王条款排雷手册](https://stardustdemo.gumroad.com/l/us-apartment-lease-12-clauses-chinese-guide)**
-- 🛍️ **[2026 北美黑五省钱与返利叠加攻略](https://stardustdemo.gumroad.com/l/black-friday-2026-chinese-guide)** · **[逛逛全部 CraftLeaf 数字工具与桌游铺 →](https://stardustdemo.gumroad.com)**
+- 🛍️ **[2026 北美黑五省钱与返利叠加攻略](https://stardustdemo.gumroad.com/l/black-friday-2026-chinese-guide)** · **[北美超市返利叠加追踪表](https://stardustdemo.gumroad.com/l/cashback-stacker)**
+- 🇺🇸 **[2025 新版美国入籍 128 题双语备考卡包](https://stardustdemo.gumroad.com/l/us-citizenship-test-2025-chinese-prep)** · **[新移民英文办事 24 招双语 AI 提示词包](https://stardustdemo.gumroad.com/l/ai-prompt-pack-bilingual)**
+- 📱 **[美国手机套餐 + 家庭宽带选购避坑指南](https://stardustdemo.gumroad.com/l/us-phone-broadband-guide)** · **[2027 华盛顿州医保开放投保期选计划指南](https://stardustdemo.gumroad.com/l/sxpiu)**
+- 💼 **[美国科技岗英文面试中文备考包](https://stardustdemo.gumroad.com/l/tech-interview-english-prep)** · **[美超 99+ 中餐食材双语速查卡](https://stardustdemo.gumroad.com/l/ingredient-cheat-sheet)** · **[10 道美超食材中英双语家常菜谱](https://stardustdemo.gumroad.com/l/bilingual-chinese-recipes-us-grocery)**
 
 ---
 
