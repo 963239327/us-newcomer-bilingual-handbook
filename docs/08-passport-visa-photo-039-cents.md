@@ -48,6 +48,5 @@
 ## 🧰 立即使用免费工具
 
 - 🪪 **免费在线打开：[美签 / 护照 / 中签 $0.39 4×6 证件照排版工具](https://963239327.github.io/craftleaf-studio/tools/id-photo/)**
-- 🔓 *(可选支持)* 需要去除排版页边角微水印、解锁全尺寸无损高清批量拼版？支持 **$3.99 终身离线版 [IDPhoto Pro](https://stardustdemo.gumroad.com/l/idphoto-pro)** 或 **$19 全站通票 [CraftLeaf All-Access Pass](https://stardustdemo.gumroad.com/l/craftleaf-all-access)**。
 
 [← 返回总目录](../README.md)

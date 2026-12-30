@@ -31,6 +31,6 @@
 
 - 🪪 需要准备入职 Badge、EAD 卡或签证续签白底证件照？用纯本地工具 $0.39 搞定：**[Passport & Visa $0.39 4×6 Photo Maker](https://963239327.github.io/craftleaf-studio/tools/id-photo/)**
 - 📈 拿到 SSN 后如何规划前 6 个月信用分？打开模拟推演：**[Credit Score Simulator](https://963239327.github.io/craftleaf-studio/tools/us-life/credit-score-simulator/)**
-- 🖨️ 可打印完整版安顿与买车核对清单 PDF：**[落地安顿与人生第一台车防坑实战手册 (Gumroad)](https://stardustdemo.gumroad.com/l/us-settling-in-and-first-car-chinese-playbook)**
+- 🖨️ 想打印完整版？本章主题收录在：**[首年 7 合 1 PDF 大礼包（100 页，¥19.9，爱发电）](https://ifdian.net/a/craftleaf?tab=shop)**
 
 [← 返回总目录](../README.md)

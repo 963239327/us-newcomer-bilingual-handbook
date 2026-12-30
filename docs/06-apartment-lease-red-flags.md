@@ -37,6 +37,6 @@
 ## 🧰 配套净版打印工具与排雷手册
 
 - 🖨️ 想把长篇租房法规网页或跟 AI 逐条审合同的对话干净打印出来对照？用我们的免费插件：**[CleanPrint AI-Chat to PDF Studio](https://963239327.github.io/craftleaf-studio/extensions/cleanprint/)**
-- 📘 完整版 12 大条款逐字英文原文拆解 + 邮件谈判模板 PDF：**[美国租房合同 12 大条款排雷手册 (Gumroad)](https://stardustdemo.gumroad.com/l/us-apartment-lease-12-clauses-chinese-guide)**
+- 🖨️ 想打印完整版？本章主题收录在：**[首年 7 合 1 PDF 大礼包（100 页，¥19.9，爱发电）](https://ifdian.net/a/craftleaf?tab=shop)**
 
 [← 返回总目录](../README.md)

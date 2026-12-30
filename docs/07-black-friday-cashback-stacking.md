@@ -47,6 +47,6 @@
 ## 🧰 配套免费计算器与省钱攻略包
 
 - 🧮 输入商品原价、税率与各层返点一键算出真实到手价：**[黑五四层返利叠加计算器 (`black-friday-calculator`)](https://963239327.github.io/craftleaf-studio/tools/us-life/black-friday-calculator/)**
-- 🖨️ 完整版各大商家返利规则与价保日历 PDF：**[2026 北美黑五省钱与返利叠加攻略 (Gumroad)](https://stardustdemo.gumroad.com/l/black-friday-2026-chinese-guide)**
+- 🖨️ 想打印完整版？本章主题收录在：**[首年 7 合 1 PDF 大礼包（100 页，¥19.9，爱发电）](https://ifdian.net/a/craftleaf?tab=shop)**
 
 [← 返回总目录](../README.md)

@@ -61,6 +61,6 @@
 ## 🧰 配套免费工具与延伸打印包
 
 - 🔊 免费在线练听力：**[WA Road Test Audio Trainer](https://963239327.github.io/craftleaf-studio/tools/us-life/wa-road-test-trainer/)**
-- 🖨️ 深度图解与练车自检表 PDF：**[华州驾照学习与路考通关准备包 (Gumroad)](https://stardustdemo.gumroad.com/l/wa-driver-license-chinese-study-roadtest-pack)**
+- 🖨️ 想打印完整版？本章主题收录在：**[首年 7 合 1 PDF 大礼包（100 页，¥19.9，爱发电）](https://ifdian.net/a/craftleaf?tab=shop)**
 
 [← 返回总目录](../README.md)

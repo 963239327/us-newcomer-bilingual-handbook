@@ -46,6 +46,6 @@
 ## 🧰 配套免费工具与可打印救急包
 
 - 📱 手机点选 1 秒生成英文就诊摘要卡：**[Doctor Symptom Card Generator](https://963239327.github.io/craftleaf-studio/tools/us-life/doctor-symptom-card/)**
-- 🖨️ 父母探亲与家庭常备双语就医手册 PDF：**[美国看病与急诊双语沟通救急包 (Gumroad)](https://stardustdemo.gumroad.com/l/us-healthcare-doctor-visit-bilingual-kit)**
+- 🖨️ 想打印完整版？本章主题收录在：**[首年 7 合 1 PDF 大礼包（100 页，¥19.9，爱发电）](https://ifdian.net/a/craftleaf?tab=shop)**
 
 [← 返回总目录](../README.md)

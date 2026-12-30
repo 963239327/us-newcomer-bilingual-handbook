@@ -33,8 +33,9 @@
 
 ## 🧰 配套效率工具与可打印材料整理包
 
+- 🧭 先确认自己第一年算税务居民、非居民还是双重身份，免费纯本地自测：**[首年税务居民身份自测](https://963239327.github.io/craftleaf-studio/tools/us-life/tax-residency-check/)**
 - 🧾 有独立咨询 / 自由职业 / 副业收入需要开规范英文账单留底？免费纯本地生成：**[No-Signup Freelancer Invoice Studio](https://963239327.github.io/craftleaf-studio/tools/invoice/)**
 - 🛡️ 把税务报错日志或财务脚本发给 AI 排查前记得先脱敏账号与个人信息：**[PasteShield Secret & PII Sanitizer](https://963239327.github.io/craftleaf-studio/extensions/pasteshield/)**
-- 🖨️ 可打印首年报税材料逐项打勾整理夹 PDF：**[美国首年报税材料整理清单 (Gumroad)](https://stardustdemo.gumroad.com/l/us-first-year-tax-prep-chinese-organizer)** · **[独立开发者与自由职业财务记账包](https://stardustdemo.gumroad.com/l/solofounder-finance-os-pro)**
+- 🖨️ 想打印完整版？本章主题收录在：**[首年 7 合 1 PDF 大礼包（100 页，¥19.9，爱发电）](https://ifdian.net/a/craftleaf?tab=shop)**
 
 [← 返回总目录](../README.md)

@@ -5,13 +5,13 @@
 
 [![Free Browser Tools Hub](https://img.shields.io/badge/Free_Local_Calculators-100%25_Client--Side_No_Login-10b981?style=for-the-badge)](https://963239327.github.io/craftleaf-studio/tools/us-life/)
 [![Passport $0.39 Photo Tool](https://img.shields.io/badge/Passport_%26_Visa_Photo-%240.39_CVS%2FWalgreens_4x6-2563eb?style=for-the-badge)](https://963239327.github.io/craftleaf-studio/tools/id-photo/)
-[![Printable PDF Deep-Dive Packs](https://img.shields.io/badge/Printable_PDF_Playbooks-CraftLeaf_Gumroad-f59e0b?style=for-the-badge)](https://stardustdemo.gumroad.com)
+[![7-in-1 Printable PDF Bundle ¥19.9](https://img.shields.io/badge/7--in--1_PDF_Bundle-%C2%A519.9-f59e0b?style=for-the-badge)](https://ifdian.net/a/craftleaf?tab=shop)
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge)](./LICENSE)
 
 **专为刚落地西雅图 / 湾区 / 纽约 / 全美的 F1/OPT 留学生、L1/H1B 工程师与新移民家庭整理的开源双语速查表**  
 *Zero ads · Zero sign-up · 100% client-side privacy-first calculators · Bilingual (简体中文 + English)*
 
-[**🧰 打开免费纯本地工具箱 →**](https://963239327.github.io/craftleaf-studio/tools/us-life/) · [**🪪 $0.39 证件照排版器 →**](https://963239327.github.io/craftleaf-studio/tools/id-photo/) · [**🛡️ PasteShield 防泄密插件 →**](https://963239327.github.io/craftleaf-studio/extensions/pasteshield/) · [**🖨️ 可打印深度 PDF 手册库 →**](https://stardustdemo.gumroad.com)
+[**🧰 打开免费纯本地工具箱 →**](https://963239327.github.io/craftleaf-studio/tools/us-life/) · [**🪪 $0.39 证件照排版器 →**](https://963239327.github.io/craftleaf-studio/tools/id-photo/) · [**🛡️ PasteShield 防泄密插件 →**](https://963239327.github.io/craftleaf-studio/extensions/pasteshield/) · [**🖨️ 首年 7 合 1 PDF 大礼包 ¥19.9 →**](https://ifdian.net/a/craftleaf?tab=shop)
 
 </div>
 
@@ -26,11 +26,11 @@
 - 西雅图 / Bellevue 路考车技没问题，却因为没听熟考官地道英文口令（*"Pull alongside the curb"* / *"Lane change when safe"*）紧张挂科；
 - 写代码把 `.env` 里的 API Key / 内网连接串直接贴进 ChatGPT / Claude 酿成安全事故。
 
-本仓库把最常踩坑的 **8 大核心场景** 浓缩成 **3 分钟可读完的 Markdown 速查表 (`docs/01..08`)**，并配套我们开发的 **6 款 100% 纯浏览器本地运行（零上传、零注册）免费交互工具**。觉得有用欢迎点右上角 **⭐ Star** 并转发给即将赴美的小伙伴！
+本仓库把最常踩坑的 **8 大核心场景** 浓缩成 **3 分钟可读完的 Markdown 速查表 (`docs/01..08`)**，并配套我们开发的 **9 款 100% 纯浏览器本地运行（零上传、零注册）免费交互工具**。觉得有用欢迎点右上角 **⭐ Star** 并转发给即将赴美的小伙伴！
 
 ---
 
-## 🧰 6 款免费纯本地交互计算器与开发者工具 (100% In-Browser · Zero Upload)
+## 🧰 9 款免费纯本地交互计算器与开发者工具 (100% In-Browser · Zero Upload)
 
 所有工具均在浏览器本地沙盒执行，照片、财务数字、症状卡与代码密钥**绝不上传任何服务器**：
 
@@ -41,6 +41,7 @@
 | 📈 **[美国零信用起步 FICO 提分模拟器](https://963239327.github.io/craftleaf-studio/tools/us-life/credit-score-simulator/)** | 动态推演压低 Statement Utilization、信用账龄、Hard Pull 对 6–12 个月信用分的影响曲线 | 刚拿 SSN / 准备申主力返现卡或车贷 |
 | 🏥 **[美国看病双语症状卡生成器 (给护士直接看)](https://963239327.github.io/craftleaf-studio/tools/us-life/doctor-symptom-card/)** | 手机点选症状部位、疼痛等级、持续时间、过敏史与用药，1 秒生成地道英文医疗摘要卡 + ER/UC 分流检查 | 新移民 / 探亲父母 / 留学生就医 |
 | 🛍️ **[黑五折上折 + 门户返利 + 信用卡四层叠加计算器](https://963239327.github.io/craftleaf-studio/tools/us-life/black-friday-calculator/)** | 精确区分折前叠加 vs 折后连乘、礼卡折扣、Rakuten 返利与 Amex/Chase Offer 真实到手价与税后成本 | 北美黑五囤货 / 装机 / 买大家电 |
+| 🧾 **[首年税务居民身份自测（183 天实质居住测试）](https://963239327.github.io/craftleaf-studio/tools/us-life/tax-residency-check/)** | 按 IRS 31/183 天测试与绿卡测试，算出第一年是税务居民、非居民还是双重身份，显示算式并可打印一页带给 CPA | 第一年报税的留学生 / 新移民 |
 | 💰 **[北美 Offer 税后到手 & F-1 OPT 免 7.65% FICA 三城对比计算器](https://963239327.github.io/craftleaf-studio/tools/us-life/offer-tax-calculator/)** | 一键勾选留学生前 5 年免扣 Social Security/Medicare 税（年省近万刀），同屏对比华州(0州税) vs 加州 vs 纽约净到手 | 校招比 Offer / 跳槽 / OPT 查误扣税 |
 | 🛡️ **[PasteShield — AI 提问前代码密钥可逆脱敏工具](https://963239327.github.io/craftleaf-studio/extensions/pasteshield/)** | 复制代码/日志给 ChatGPT/Claude 前自动把密钥变成 `<OPENAI_KEY_1>`，AI 回复后一键还原真实密钥 ([VS Code 官方市场](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer) / [GitHub](https://github.com/963239327/pasteshield-secret-sanitizer)) | 北美 SWE / MLE / DevOps 工程师 |
 | 🖨️ *(Bonus)* **[CleanPrint — ChatGPT/Claude 对话净版省墨导出 PDF](https://963239327.github.io/craftleaf-studio/extensions/cleanprint/)** | 解决 AI 长对话打印只出第 1 页、代码块被腰斩、深色背景费墨问题 ([Firefox 官方商店](https://addons.mozilla.org/en-US/firefox/addon/cleanprint-ai-chat-to-pdf/) / [GitHub](https://github.com/963239327/cleanprint-ai-chat-to-pdf)) | 刷题复盘 / 系统设计笔记打印 |
@@ -62,18 +63,15 @@
 
 ---
 
-## 🖨️ 可打印深度实战 PDF 手册库 (Printable Deep-Dive Playbooks)
+## 🖨️ 可打印 PDF 合集：首年 7 合 1 大礼包 (Printable 7-in-1 Bundle)
 
-如果你希望把完整版双语对照流程图、可勾选纸质 Checklist、看病/租房/买车现场沟通逐字稿打印出来放在家里或发给父母伴侣备用，欢迎支持我们在 Gumroad 上的独立整理合集：
+想把完整版流程图和可勾选清单打印出来放在家里，或发给父母、伴侣备用，可以一次备齐：
 
-- 📦 **[北美新移民首年安顿 7 合 1 全家桶总包 (7-in-1 Master Bundle)](https://stardustdemo.gumroad.com/l/us-newcomer-first-year-7in1-bundle)** — 一次打包全部首年核心 PDF 指南与打印核对表
-- 🚗 **[落地安顿与人生第一台车防坑实战手册](https://stardustdemo.gumroad.com/l/us-settling-in-and-first-car-chinese-playbook)** + **[华州驾照学习与路考准备包](https://stardustdemo.gumroad.com/l/wa-driver-license-chinese-study-roadtest-pack)**
-- 💳 **[美国零信用到高分实战指南](https://stardustdemo.gumroad.com/l/us-credit-from-zero-chinese-guide)** + **[首年报税材料整理清单](https://stardustdemo.gumroad.com/l/us-first-year-tax-prep-chinese-organizer)**
-- 🏥 **[美国看病与急诊双语沟通救急包](https://stardustdemo.gumroad.com/l/us-healthcare-doctor-visit-bilingual-kit)** + **[美国租房合同 12 大霸王条款排雷手册](https://stardustdemo.gumroad.com/l/us-apartment-lease-12-clauses-chinese-guide)**
-- 🛍️ **[2026 北美黑五省钱与返利叠加攻略](https://stardustdemo.gumroad.com/l/black-friday-2026-chinese-guide)** · **[北美超市返利叠加追踪表](https://stardustdemo.gumroad.com/l/cashback-stacker)**
-- 🇺🇸 **[2025 新版美国入籍 128 题双语备考卡包](https://stardustdemo.gumroad.com/l/us-citizenship-test-2025-chinese-prep)** · **[新移民英文办事 24 招双语 AI 提示词包](https://stardustdemo.gumroad.com/l/ai-prompt-pack-bilingual)**
-- 📱 **[美国手机套餐 + 家庭宽带选购避坑指南](https://stardustdemo.gumroad.com/l/us-phone-broadband-guide)** · **[2027 华盛顿州医保开放投保期选计划指南](https://stardustdemo.gumroad.com/l/sxpiu)**
-- 💼 **[美国科技岗英文面试中文备考包](https://stardustdemo.gumroad.com/l/tech-interview-english-prep)** · **[美超 99+ 中餐食材双语速查卡](https://stardustdemo.gumroad.com/l/ingredient-cheat-sheet)** · **[10 道美超食材中英双语家常菜谱](https://stardustdemo.gumroad.com/l/bilingual-chinese-recipes-us-grocery)**
+- 📦 **[《北美新移民与留学生首年生活通关 7 合 1 全景大礼包》](https://ifdian.net/a/craftleaf?tab=shop)** — 100 页高清 PDF，**¥19.9**
+- **包含 7 部分**：华州驾照路考 36 口令卡、零信用养 750+、首年报税归档、看病防天价账单、租约 12 条款、买车全包砍价、黑五返利叠加
+- **怎么买**：在爱发电电铺选购，登录后用微信 / 支付宝付款，付款后自动发送兑换码领取 PDF
+
+其他手册和工具见 **[CraftLeaf 数字总目录](https://963239327.github.io/craftleaf-studio/store/)**。
 
 ---
 

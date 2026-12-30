@@ -55,6 +55,6 @@
 ## 🧰 配套免费模拟器与深度指南
 
 - 📈 动手拖动滑块算算你的 Utilization 与申卡对分数影响：**[美国信用分起步模拟器 (`credit-score-simulator`)](https://963239327.github.io/craftleaf-studio/tools/us-life/credit-score-simulator/)**
-- 🖨️ 完整版建信时间表与申卡规划 PDF：**[美国零信用到高分实战指南 (Gumroad)](https://stardustdemo.gumroad.com/l/us-credit-from-zero-chinese-guide)**
+- 🖨️ 想打印完整版？本章主题收录在：**[首年 7 合 1 PDF 大礼包（100 页，¥19.9，爱发电）](https://ifdian.net/a/craftleaf?tab=shop)**
 
 [← 返回总目录](../README.md)
